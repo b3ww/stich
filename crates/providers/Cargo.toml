@@ -1,0 +1,15 @@
+[package]
+name = "stich-providers"
+description = "Adaptateurs de fournisseurs de modèles (OpenAI-compatible, Anthropic, Gemini)"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+stich-core = { workspace = true }
+
+[dev-dependencies]
+
+[lints]
+workspace = true

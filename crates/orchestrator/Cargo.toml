@@ -1,0 +1,20 @@
+[package]
+name = "stich-orchestrator"
+description = "Binaire Stich : bot Discord, planificateur, client MCP"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[[bin]]
+name = "stich"
+path = "src/main.rs"
+
+[dependencies]
+stich-core = { workspace = true }
+stich-providers = { workspace = true }
+
+[dev-dependencies]
+
+[lints]
+workspace = true
